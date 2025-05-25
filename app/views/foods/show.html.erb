@@ -92,7 +92,7 @@
               <div class="p-3">
                 <h1 class="text-xl lg:text-2xl font-bold underline"><%= Food.human_attribute_name(:cooking_time) %></h1>
                 <div class="p-2">
-                  <%= @food.cooking_time %>
+                  <%= @food.cooking_time_i18n %>
                 </div>
               </div>
               <!-- コメント -->
@@ -148,9 +148,10 @@
         </div>
       </div>
     </div>
-    <div class="m-3 lg:m-10 pt-7 border-t-2 border-orange-200">
-      <div class="text-center">
-        <p class="text-gray-600 text-3xl">
+    <% if @relevance_foods.present? %>
+      <div class="m-3 lg:m-10 pt-7 border-t-2 border-orange-200">
+        <div class="text-center">
+          <p class="text-gray-600 text-3xl">
           あなたにおすすめのレシピ
         </p>
       </div>
@@ -159,7 +160,7 @@
           <%= render partial: 'relevance_food', collection: @relevance_foods %>
         </div>
       </div>
-    </div>
+    <% end %>
   </div>
 </div>
 

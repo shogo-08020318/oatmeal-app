@@ -54,7 +54,7 @@ ja:
   enums:
     food:
       cooking_time:
-        under_five_minutes: 5分未満
+        under_five_minutes: 5分
         ten_minutes: 10分
         thirty_minutes: 30分
         one_hour: 1時間
